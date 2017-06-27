@@ -25,7 +25,8 @@ Deploys to the production site are automatically initiated by merges to the `mas
 - Merge
 
 **Some things to be mindful of:**
-- **Style updates?** Bump the version number. This ultimately will force the browser to download the most updated compiled styles, as opposed to using what it may already have in its cache. You can bump version numbers by doing
+- **Style updates?** Bump the version number. This ultimately will force the browser to download the most updated compiled styles, as opposed to using what it may already have in its cache. You can quickly bump the version number with `npm version patch` or `npm version minor`.
+  - **Note:** We can eliminate this manual step by solving [#113](https://github.com/shinetext/aurora/issues/113)
 - *Other gotchas?*
 
 ### Post-merge testing
