@@ -8,6 +8,7 @@ Deploys to the staging site are automatically initiated by merges/commits to the
 
 - Open a Pull Request from the feature branch
 - Get the Pull Request approved by a relevant engineer
+- Add any new environment variables to the staging environment
 - Merge
 
 ### Post-merge testing
@@ -22,6 +23,7 @@ Deploys to the production site are automatically initiated by merges to the `mas
 
 - Verify testing on the staging site
 - Open Pull Request from `dev` into `master`
+- Add any new environment variables to the production environment
 - Merge
 
 **Some things to be mindful of:**
